@@ -20,4 +20,4 @@ Una ves que el usuario aya iniciado, esta se muestran los siguientes parámetros
 | user.permissions | Contiene un arreglo con todos los permisos que posee el usuario, los cuales están asociados a los grupos. |
 | user.user | Contiene el nombre del usuario. |
 | user.email | Contiene el Email asociado al usuario. |
-| user.status |
+| user.status | Este parámetro identifica si el usuario a validado su cuenta de email. |
