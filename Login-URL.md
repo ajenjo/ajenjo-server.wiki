@@ -8,5 +8,5 @@ La URL es generada siguiendo una serie de parámetros que cuenta con el **token 
 | TOKEN SESSION | Este es el token asociado a la sesión que la aplicación maneja del usuario. |
 | URL RETURN | Identifica la url a la que retorna el usuario tras haber iniciado sesión |
 
-- Ex: https://session.example.com/login/r?s=1111111111&r=https://app.example.com/hello
+- Ex: `https://session.example.com/login/r?s=1111111111&r=https://app.example.com/hello`
 
