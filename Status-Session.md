@@ -1,6 +1,6 @@
 URL: `/api/status`
 
-EX: https://session.example.com/api/status
+EX: `https://session.example.com/api/status`
 
 Muestra el actual estado la sesión actual. Con la que el usuario tiene acceso al servicio.
 
