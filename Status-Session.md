@@ -6,12 +6,35 @@ Muestra el actual estado la sesión actual. Con la que el usuario tiene acceso a
 
 Este retorna el estado de la sesión según el usuario, la cual retornara los siguientes parámetros.
 
+````json
+{
+  "login": false
+}
+```
 | Nombre | Definición |
 | ---- | ---- |
 | login | Indica si la sesión se encuentra iniciada o no. Mostrando `false` como no iniciada y `true` como iniciada. |
 
 Una ves que el usuario aya iniciado, esta se muestran los siguientes parámetros.
 
+```json
+{
+  "login": true,
+  "momory": {
+    "sesionactive": true
+  },
+  "user": {
+    "groups": [],
+    "permissions": [],
+    "user": "abc",
+    "email": "abc@abc.com",
+    "status": false,
+    "createdAt": "2015-08-18T05:40:43.110Z",
+    "updatedAt": "2015-08-18T05:46:46.156Z",
+    "id": 1
+  }
+}
+```
 | Nombre | Definición |
 | ---- | ---- |
 | momory | Esta es un memoria que se almacena junto a la sesión. |
