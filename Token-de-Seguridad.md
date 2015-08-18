@@ -19,3 +19,30 @@ set-cookie: ajenjo.session=s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2
 Date: Tue, 18 Aug 2015 06:53:03 GMT
 Connection: keep-alive
 ```
+
+Para obtener el token se obtiene descomponiendo la cookie `ajenjo.session` obtenida. 
+
+```http
+set-cookie: ajenjo.session=s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2FBy6hnqdAupIg7HSWquqhuBUpIg0c; Path=/; Expires=Fri, 18 Sep 2015 06:53:03 GMT; HttpOnly
+```
+
+```cookie
+ajenjo.session=s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2FBy6hnqdAupIg7HSWquqhuBUpIg0c
+```
+
+```
+ajenjo.session
+s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2FBy6hnqdAupIg7HSWquqhuBUpIg0c
+```
+
+```
+s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2FBy6hnqdAupIg7HSWquqhuBUpIg0c
+```
+
+Decode
+
+s:dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk/By6hnqdAupIg7HSWquqhuBUpIg0c
+
+s:**dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp**.Hdc6vbIw69kjIk/By6hnqdAupIg7HSWquqhuBUpIg0c
+
+Sesión Token: dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp
