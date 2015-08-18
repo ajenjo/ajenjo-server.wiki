@@ -28,10 +28,7 @@ Una ves que el usuario aya iniciado, esta se muestran los siguientes parámetros
     "permissions": [],
     "user": "abc",
     "email": "abc@abc.com",
-    "status": false,
-    "createdAt": "2015-08-18T05:40:43.110Z",
-    "updatedAt": "2015-08-18T05:46:46.156Z",
-    "id": 1
+    "status": false
   }
 }
 ```
