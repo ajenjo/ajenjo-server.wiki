@@ -41,8 +41,6 @@ s%3Adp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk%2FBy6hnqdAupIg7HSWquqhuBUpIg
 
 Decode
 
-s:dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp.Hdc6vbIw69kjIk/By6hnqdAupIg7HSWquqhuBUpIg0c
-
 s:**dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp**.Hdc6vbIw69kjIk/By6hnqdAupIg7HSWquqhuBUpIg0c
 
 Sesión Token: dp0e_7-LR8CNxWdQsQaRSW_ZBUMdTJTp
